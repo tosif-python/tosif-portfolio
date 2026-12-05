@@ -1,0 +1,88 @@
+{
+    "skills":  [
+                   [
+                       "Backend \u0026 APIs",
+                       [
+                           "Python",
+                           "Django",
+                           "REST APIs",
+                           "SQL Database Design"
+                       ]
+                   ],
+                   [
+                       "Web \u0026 Mobile",
+                       [
+                           "JavaScript",
+                           "CSS",
+                           "React Native",
+                           "Full-Stack Development"
+                       ]
+                   ],
+                   [
+                       "Intelligent \u0026 Enterprise Systems",
+                       [
+                           "Artificial Intelligence",
+                           "Machine Learning",
+                           "Blockchain",
+                           "ERP Implementation"
+                       ]
+                   ]
+               ],
+    "education":  {
+                      "institution":  "University of Lahore",
+                      "degree":  "Software Engineering",
+                      "period":  "2020 - 2024"
+                  },
+    "services":  [
+                     [
+                         "AI Development",
+                         "Intelligent applications and machine learning solutions."
+                     ],
+                     [
+                         "Web Development",
+                         "Modern websites and full-stack web platforms."
+                     ],
+                     [
+                         "Mobile App Development",
+                         "Cross-platform mobile applications."
+                     ],
+                     [
+                         "AI \u0026 Automation",
+                         "Intelligent workflows and business process automation."
+                     ],
+                     [
+                         "CRM Solutions",
+                         "Customer relationship management systems."
+                     ],
+                     [
+                         "ERP Solutions",
+                         "Enterprise resource planning and implementation."
+                     ]
+                 ],
+    "experience":  [
+                       {
+                           "company":  "Robonex",
+                           "role":  "Python Developer",
+                           "period":  "February 2025 - Present",
+                           "description":  "Built and maintained Python and Django web applications, focusing on backend development, system architecture and database management.\nDeveloped and integrated core business logic and backend features, emphasizing performance, scalability and maintainability.\nDebugged and troubleshot applications to support secure, efficient and reliable backend systems."
+                       },
+                       {
+                           "company":  "NthLogics",
+                           "role":  "Python Developer",
+                           "period":  "February 2024 - January 2025",
+                           "description":  "Developed Python and Django web applications, focusing on backend functionality, application architecture and database management.\nImplemented business logic and maintainable, scalable backend solutions.\nStrengthened web development, debugging and troubleshooting skills while building reliable backend systems."
+                       },
+                       {
+                           "company":  "AA Design Studio",
+                           "role":  "Software Engineer",
+                           "period":  "September 2023 - February 2024",
+                           "description":  "Developed an ERP system for the design studio to support its business operations.\nDeveloped the company website as part of its digital presence."
+                       },
+                       {
+                           "company":  "Zindaani Corporate",
+                           "role":  "Junior Software Engineer",
+                           "period":  "January 2023 - August 2023",
+                           "description":  "Developed an ERP system and a corporate website.\nManaged and maintained the company websites and software systems."
+                       }
+                   ]
+}
