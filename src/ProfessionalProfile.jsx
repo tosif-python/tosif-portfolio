@@ -1,3 +1,4 @@
+import ProjectTechnology from './ProjectTechnology';
 import profile from './professional-profile.json';
 
 export default function ProfessionalProfile() {
@@ -6,6 +7,7 @@ export default function ProfessionalProfile() {
       <p className="eyebrow"><span className="dot"/> 03 / TECHNICAL EXPERTISE</p>
       <div className="section-head"><h2>Tools I build with<span>.</span></h2><p>My technical toolkit across intelligent systems, digital platforms and enterprise software.</p></div>
       <div className="profile-grid">{profile.skills.map(([group, skills], i) => <article className="profile-card" key={group}><span className="profile-index">0{i+1} / STACK</span><h3>{group}</h3><div className="profile-tags">{skills.map(skill => <span key={skill}>{skill}</span>)}</div></article>)}</div>
+    <ProjectTechnology overview/>
     </section>
     <section id="experience" className="profile-section wrap">
       <p className="eyebrow"><span className="dot"/> 04 / PROFESSIONAL JOURNEY</p>

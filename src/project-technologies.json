@@ -1,0 +1,196 @@
+{
+  "portfolioTools": [
+    [
+      "Frontend & build",
+      [
+        "React.js",
+        "Vite",
+        "HTML5",
+        "CSS",
+        "npm"
+      ]
+    ],
+    [
+      "Development workflow",
+      [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "PowerShell"
+      ]
+    ],
+    [
+      "Hosting",
+      [
+        "Vercel"
+      ]
+    ]
+  ],
+  "projects": {
+    "AI Chat System": [
+      "Python",
+      "OpenAI API",
+      "Whisper",
+      "Text-to-Speech",
+      "WebSockets"
+    ],
+    "Blood Group Detector": [
+      "Python",
+      "OpenCV",
+      "NumPy",
+      "TensorFlow",
+      "Scikit-learn"
+    ],
+    "Story Teller": [
+      "Python",
+      "LLMs",
+      "Image Generation APIs",
+      "Text-to-Speech",
+      "FFmpeg"
+    ],
+    "Brain Stroke AI": [
+      "Python",
+      "PyTorch",
+      "MONAI",
+      "NiBabel",
+      "U-Net",
+      "OpenCV"
+    ],
+    "Urdu Scanner": [
+      "Python",
+      "Tesseract OCR",
+      "OpenCV",
+      "Transformers",
+      "Translation APIs"
+    ],
+    "ZenAI": [
+      "Python",
+      "Django",
+      "OpenAI API",
+      "LangChain",
+      "RAG"
+    ],
+    "AI Developer Support": [
+      "Python",
+      "LLMs",
+      "LangChain",
+      "RAG",
+      "Vector Databases"
+    ],
+    "AA Design": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React.js",
+      "SEO"
+    ],
+    "Porta": [
+      "React.js",
+      "Django",
+      "REST APIs",
+      "LLM APIs"
+    ],
+    "Pizzeria Al Basilico": [
+      "Django",
+      "React.js",
+      "PostgreSQL",
+      "Payment Gateway Integration"
+    ],
+    "Social Vibing": [
+      "React.js",
+      "Django REST Framework",
+      "WebSockets",
+      "Redis"
+    ],
+    "Event Management System": [
+      "Django",
+      "Celery",
+      "Redis",
+      "PostgreSQL"
+    ],
+    "M Fitness Gym": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Responsive Design"
+    ],
+    "Sidra Cotton City": [
+      "Django",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "SEO"
+    ],
+    "Car Bidding": [
+      "Django Channels",
+      "WebSockets",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "P2P Transfer": [
+      "JavaScript",
+      "WebRTC",
+      "WebSockets",
+      "STUN/TURN"
+    ],
+    "Hadaya": [
+      "React Native",
+      "Expo",
+      "Shopify Storefront API"
+    ],
+    "Cabs": [
+      "React Native",
+      "Google Maps API",
+      "Geolocation",
+      "REST APIs"
+    ],
+    "Tithing": [
+      "React Native",
+      "TypeScript",
+      "REST APIs"
+    ],
+    "Doctor Aid": [
+      "React Native",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Access Control"
+    ],
+    "Life Saver": [
+      "React Native",
+      "Geolocation",
+      "Push Notifications",
+      "REST APIs"
+    ],
+    "Laam Lakri": [
+      "Django",
+      "React.js",
+      "PostgreSQL",
+      "Payment Gateway Integration"
+    ],
+    "Noir Blance": [
+      "React.js",
+      "Django REST Framework",
+      "SQL"
+    ],
+    "Khud Sakht": [
+      "Three.js",
+      "React Three Fiber",
+      "WebGL",
+      "JavaScript",
+      "Blender"
+    ],
+    "Zafri Yaqoob Bedding": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React.js",
+      "SEO"
+    ],
+    "Iram Ali Store": [
+      "Django",
+      "React.js",
+      "REST APIs",
+      "PostgreSQL"
+    ]
+  }
+}
