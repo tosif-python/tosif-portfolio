@@ -3,9 +3,9 @@ import technology from './project-technologies.json';
 export default function ProjectTechnology({ project, compact = false, overview = false }) {
   if (overview) return (
     <div className="tech-overview">
-      <p className="profile-index">PORTFOLIO DEVELOPMENT TOOLKIT</p>
+      <p className="profile-index">DEVELOPMENT TOOLKIT</p>
       <h3>Development tools &amp; platforms</h3>
-      <p>Technologies used to build, manage or deploy this portfolio. These are separate from the suggested stacks for individual projects.</p>
+      <p>Tools and platforms I use across software development, design, testing, automation and deployment. Separate from the suggested stacks for individual projects.</p>
       <div className="tech-tool-grid">{technology.portfolioTools.map(([group, tools]) => <div className="tech-tool-group" key={group}><h4>{group}</h4><div className="tech-tags">{tools.map(tool => <span key={tool}>{tool}</span>)}</div></div>)}</div>
     </div>
   );
