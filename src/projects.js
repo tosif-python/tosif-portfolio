@@ -25,4 +25,6 @@ export const projects = [
   ["Khud Sakht", "E-commerce", "Interactive 3D e-commerce experience allowing customers to design outfits and preview changes in real time.", "3D customization • Real-time preview"],
   ["Zafri Yaqoob Bedding", "E-commerce", "Product showcase store for a bedding brand, designed to present its collection and engage prospective customers.", "Product showcase • Bedding retail"],
   ["Iram Ali Store", "E-commerce", "Custom online store with an administrative dashboard for listing and selling products.", "Product listings • Online sales • Admin dashboard"],
-].map(([name, category, description, features], i) => ({ id: i + 1, name, category, description, features }));
+  ["Art Gallery — AI & AR Art Marketplace", "E-commerce", "Online art marketplace featuring buyer, seller and administrator panels, with augmented reality functionality designed to let buyers visualize artwork on their walls before purchase.", "Art marketplace • Buyer, seller and administrator panels • AR artwork previews", "27.jpg"],
+  ["Serenity Connect — Digital Mental Wellness Platform", "Web", "Digital mental wellness platform designed to connect users with listeners and therapists through text, audio and video, with role-based dashboards for users, listeners, therapists and administrators.", "Text, audio and video • Listener and therapist connections • Role-based dashboards", "28.jpg"],
+].map(([name, category, description, features, thumbnail], i) => ({ id: i + 1, name, category, description, features, thumbnail: thumbnail ?? `${i + 1}.svg` }));

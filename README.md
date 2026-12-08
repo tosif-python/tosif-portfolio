@@ -1,8 +1,21 @@
 # Tosif Murtaza — Software Engineering Portfolio
 
-A React and Vite portfolio featuring 26 project summaries across AI, web, mobile, and e-commerce. The site includes category filters, keyword search, project details, technical skills, and professional background.
+A React and Vite portfolio featuring 28 project summaries across AI, web, mobile, and e-commerce. The site includes category filters, keyword search, project details, technical skills, and professional background.
 
 [Open the live portfolio](https://tosif-portfolio-eight.vercel.app/)
+
+## Projects
+
+| Category | Projects |
+| --- | ---: |
+| AI | 7 |
+| Web | 10 |
+| Mobile | 5 |
+| E-commerce | 6 |
+| **Total** | **28** |
+
+- **Art Gallery — AI & AR Art Marketplace** (E-commerce). Online art marketplace featuring buyer, seller and administrator panels, with augmented reality functionality designed to let buyers visualize artwork on their walls before purchase.
+- **Serenity Connect — Digital Mental Wellness Platform** (Web). Digital mental wellness platform designed to connect users with listeners and therapists through text, audio and video, with role-based dashboards for users, listeners, therapists and administrators.
 
 ## Run locally
 
