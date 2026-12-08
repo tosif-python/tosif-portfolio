@@ -1,5 +1,6 @@
 import ProjectTechnology from './ProjectTechnology';
 import ProfessionalProfile from './ProfessionalProfile';
+import profilePortrait from './assets/tosif-profile-github.jpg';
 import { useRef, useState } from 'react';
 import { ArrowUpRight, ArrowDown, Search, X, Menu, Mail, Download } from 'lucide-react';
 import { projects } from './projects';
@@ -55,7 +56,29 @@ export default function App() {
           <div className="project-grid">{visible.map(p=>{return <button key={p.id} className="project" onClick={()=>openProject(p)}><div className={`project-art tone-${p.id%3}`}><span className="project-number">{String(p.id).padStart(2,'0')} / {projects.length}</span><img className="project-thumb" src={`${import.meta.env.BASE_URL}project-thumbnails/${p.thumbnail}`} alt="" loading="lazy" decoding="async"/><ArrowUpRight className="project-arrow" size={26}/></div><div className="project-copy"><span className="tag">{p.category}</span><h3>{p.name}</h3><p>{p.description}</p><ProjectTechnology project={p.name} compact/><span className="detail-link">Project details <ArrowUpRight size={15}/></span></div></button>})}</div>
           {!visible.length && <p className="empty">No matching projects. Try another search or category.</p>}
         </section>
-        <section id="about" className="about"><div className="wrap about-grid"><div><p className="eyebrow">02 / ABOUT ME</p><h2>Curiosity meets<br/>engineering<span>.</span></h2></div><div><p>I'm Tosif Murtaza, a Software Engineering graduate from the University of Lahore. My portfolio explores how software can solve practical problems, connect people, and improve digital experiences.</p><p>My project areas include conversational AI, computer vision, OCR, web platforms, mobile applications, and interactive commerce.</p><div className="education"><span>EDUCATION</span><h3>Software Engineering</h3><p>University of Lahore</p></div>{resume && <a className="btn dark" href={resume} download>Download résumé <Download size={19}/></a>}</div></div></section>
+        <section id="about" className="about">
+          <div className="wrap about-grid">
+            <div>
+              <p className="eyebrow">02 / ABOUT ME</p>
+              <h2>Curiosity meets<br/>engineering<span>.</span></h2>
+              <img
+                className="about-portrait"
+                src={profilePortrait}
+                alt="Portrait of Tosif Murtaza"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div>
+              <p>I'm Tosif Murtaza, a Software Engineering graduate from the University of Lahore. My portfolio explores how software can solve practical problems, connect people, and improve digital experiences.</p>
+              <p>My project areas include conversational AI, computer vision, OCR, web platforms, mobile applications, and interactive commerce.</p>
+              <div className="education"><span>EDUCATION</span><h3>Software Engineering</h3><p>University of Lahore</p></div>
+              {resume && <a className="btn dark" href={resume} download>Download résumé <Download size={19}/></a>}
+            </div>
+          </div>
+        </section>
         <ProfessionalProfile/>
         <section id="contact" className="contact wrap"><p className="eyebrow"><span className="dot"/> 06 / GET IN TOUCH</p><h2>Let's build<br/>something<span>.</span></h2><p>Have a project, collaboration or software engineering opportunity? Get in touch.</p><a className="email" href={`mailto:${email}`}><Mail size={25}/>{email}<ArrowUpRight size={25}/></a><div className="socials">{links.github && <a href={links.github} target="_blank" rel="noreferrer"><ArrowUpRight size={19}/> GitHub</a>}{links.linkedin && <a href={links.linkedin} target="_blank" rel="noreferrer"><ArrowUpRight size={19}/> LinkedIn</a>}</div></section>
       </main>
