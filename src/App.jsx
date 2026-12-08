@@ -9,6 +9,15 @@ import { projects } from './projects';
 const links = { github: 'https://github.com/tosif-python', linkedin: 'https://www.linkedin.com/in/tosif-python-dev/' };
 const email = 'tosif.python@gmail.com';
 const categories = ['All', 'AI', 'Web', 'Mobile', 'E-commerce'];
+const portfolioStats = [
+  ['AI', 'AI projects'],
+  ['Web', 'Web platforms'],
+  ['Mobile', 'Mobile applications'],
+].map(([category, label]) => [projects.filter(project => project.category === category).length, label]);
+const stats = [
+  [projects.length, 'Portfolio projects'],
+  ...portfolioStats,
+];
 const featured = ['Brain Stroke AI', 'Khud Sakht', 'Blood Group Detector', 'Urdu Scanner'];
 const ordered = [...projects].sort((a,b) => (featured.includes(a.name) ? featured.indexOf(a.name) : 100 + a.id) - (featured.includes(b.name) ? featured.indexOf(b.name) : 100 + b.id));
 const resume = import.meta.env.VITE_RESUME_AVAILABLE !== 'false' ? `${import.meta.env.BASE_URL}resume.pdf` : '';
@@ -47,7 +56,7 @@ export default function App() {
           </div>
         </section>
         <div className="strip" aria-hidden="true">{[0,1].map(n=><div className="strip-content" key={n}>ARTIFICIAL INTELLIGENCE <b>✳</b> WEB DEVELOPMENT <b>✳</b> MOBILE APPS <b>✳</b> E-COMMERCE <b>✳</b></div>)}</div>
-        <section className="stats wrap" aria-label="Portfolio statistics">{[[projects.length,'Portfolio projects'],['07','AI projects'],['09','Web platforms'],['05','Mobile applications']].map(([n,t])=><div key={t}><strong>{n}<span>.</span></strong><p>{t}</p></div>)}</section>
+        <section className="stats wrap" aria-label="Portfolio statistics">{stats.map(([count, label]) => <div key={label}><strong>{String(count).padStart(2, '0')}<span>.</span></strong><p>{label}</p></div>)}</section>
         <section id="work" className="work wrap">
           <p className="eyebrow"><span className="dot"/> 01 / PROJECT ARCHIVE</p>
           <div className="section-head"><h2>Selected work<span>.</span></h2><p>A collection of digital products across four areas of software engineering. Explore each project individually.</p></div>
